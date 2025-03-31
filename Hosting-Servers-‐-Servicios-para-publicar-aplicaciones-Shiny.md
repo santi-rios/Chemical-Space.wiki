@@ -12,6 +12,7 @@
 
 [Shinyapps.io](https://www.shinyapps.io/)
 
+- Publica desde tu consola de RSudio a shinyapps.io en pocos pasos.
 - [planes](https://www.shinyapps.io/#pricing-anchor)
   - gratis (actual)
     - 5 aplicaciones
@@ -52,7 +53,11 @@
 - [Tutorial](https://hosting.analythium.io/how-to-host-shiny-apps-on-the-digitalocean-app-platform/)
   - [Tutorial 2](https://deanattali.com/2015/05/09/setup-rstudio-shiny-server-digital-ocean/)
   -  [Tutorial 3](https://www.marinedatascience.co/blog/2019/04/28/run-shiny-server-on-your-own-digitalocean-droplet-part-1/)
-  -  
+
+## [EC2 Ubuntu instance](https://aws.amazon.com/ec2/?nc2=h_ql_prod_fs_ec2) on Amazon AWS
+
+- Permite 750 horas de uso por 12 meses de forma gratuita
+- [Tutorial](https://www.appsilon.com/post/how-to-share-r-shiny-apps#github)
 
 # Servidor propio
 
